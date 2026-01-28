@@ -1,0 +1,29 @@
+.container {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center; /* horizontal */
+  justify-items: ce;
+  align-items: center; /* vertical */
+  align-content: center;
+}
+
+.confirm-reset {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirm-reset .cancel {
+  font-size: 12px;
+  min-width: 60px;
+  height: 50px;;
+  background-color: #ff1f1f;
+}
+
+.confirm-reset .yes {
+  font-size: 12px;
+  min-width: 60px;
+  height: 50px;;
+}

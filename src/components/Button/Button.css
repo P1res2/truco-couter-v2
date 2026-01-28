@@ -1,0 +1,21 @@
+.button {
+  height: 70px;
+  min-width: 70px;
+  color: #ffffff;
+  box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  cursor: pointer;
+  margin: 16px;
+}
+
+.truco {
+  background-color: #ff0000;
+  font-weight: 700;
+}
+
+.plus {
+  font-size: 35px;
+  padding: 0px;
+  margin: 0px;
+  margin-top: 32px;
+}
